@@ -59,6 +59,12 @@ Laporan: tabel cakupan AC, temuan P1–P3, dan usulan **hapus** selain usulan ta
 pengecekan sesaat (`expect(await x.isVisible())`), locator rapuh, `force: true`, test tanpa `expect`, password tertulis di kode, dan **AC yang belum punya test**.
 `node scripts/selftest.mjs` wajib lulus setelah script diubah.
 
+## Dasar keputusan
+[dasar.md](reference/dasar.md) mencatat sumber tiap aturan, kekuatan buktinya (**A** standar · **B** riset · **C** panduan ahli · **D** pendapat), dan batasnya.
+- Mengusulkan sesuatu yang mengubah hasil → sebut dasarnya dan tingkatnya. Tingkat D ditawarkan sebagai pilihan, tidak disebut aturan.
+- Keputusan baru yang belum ada di sana → cari sumbernya dulu, termasuk yang membantah. Tidak ketemu → bilang terus terang bahwa itu pendapat.
+- Jangan pernah mengarang sumber, angka, atau kutipan.
+
 ## Referensi
 | File | Baca saat |
 |---|---|
